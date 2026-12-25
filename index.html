@@ -99,6 +99,19 @@ footer{background:var(--co);color:var(--oat);padding:80px var(--pad) 40px;font-s
 .cols a:hover{font-weight:700}
 .legal{border-top:1px solid rgba(255,248,240,.25);margin-top:48px;padding-top:24px;font-size:13px}
 
+/* green areas: hover swaps dark green and light green */
+.btn:hover,.btn.ghost:hover{background:var(--pi);border-color:var(--pi);color:var(--eg)}
+.card.green,.card.dark,.how,.join{transition:background-color .45s,color .45s,transform .45s var(--ease)}
+.how .eye,.how .num,.join .btn{transition:background-color .45s,color .45s,border-color .45s,transform .35s var(--ease)}
+.card.green:hover,.card.green:focus-visible{background:var(--eg);color:var(--pi)}
+.card.dark:hover,.card.dark:focus-visible{background:var(--pi);color:var(--eg)}
+.how:hover,.how:focus-within{background:var(--pi);color:var(--eg)}
+.how:hover .eye,.how:focus-within .eye{color:var(--eg)}
+.how:hover .num,.how:focus-within .num{background:var(--eg);color:var(--pi)}
+.join:hover,.join:focus-within{background:var(--eg);color:var(--pi)}
+.join:hover .btn,.join:focus-within .btn{background:var(--pi);border-color:var(--pi);color:var(--eg)}
+.join:hover .btn:hover{background:var(--oat);border-color:var(--oat)}
+
 /* reveal on scroll */
 .js .reveal{opacity:0;transform:translateY(48px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
 .js .reveal.in{opacity:1;transform:none}
@@ -144,9 +157,9 @@ footer{background:var(--co);color:var(--oat);padding:80px var(--pad) 40px;font-s
 <section class="band blush" tabindex="0"><div class="reveal"><svg role="img" aria-label="VÉRIA symbol" width="56" height="56" viewBox="14.3 7 102 103" style="display:block;flex:none;"><path d="M73.48 87.42 L48.93 37.09 A15 15 0 0 0 21.97 50.24 L46.52 100.58 A15 15 0 0 0 73.48 87.42Z" fill="#FFF8F0"/><path d="M46.52 87.42 L81.59 15.52 A15 15 0 0 1 108.55 28.67 L73.48 100.58 A15 15 0 0 1 46.52 87.42Z" fill="#17402F"/><path d="M60 59.78 L73.48 87.42 A15 15 0 1 1 46.52 87.42Z" fill="#4E2D22"/></svg><h2>Your future starts with your choices.</h2></div></section>
 <section id="features">
   <div class="reveal"><p class="eye">Features</p><h2>Everything your money needs.<br>Nothing it doesn’t.</h2></div>
-  <div class="cards"><div class="reveal" style="--d:0.0s"><article class="card green"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#17402F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><path d="M18 8 H46 V56 L39 51 L32 56 L25 51 L18 56 Z"/><path d="M26 22 H38"/><path stroke="#FFF8F0" d="M26 34 H38"/></svg><h3>Know where it goes.</h3><p>Spending sorted into plain categories, with no judgement attached.</p></article></div><div class="reveal" style="--d:0.15s"><article class="card blush" tabindex="0"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><circle cx="30" cy="34" r="22"/><circle cx="30" cy="34" r="9"/><path stroke="#FFF8F0" d="M38 26 L52 10"/></svg><h3>Give it a goal.</h3><p>Name what you are saving for, set an amount and watch it fill up.</p></article></div><div class="reveal" style="--d:0.3s"><article class="card dark"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#FFF8F0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><path d="M32 56 V32"/><path d="M32 40 C18 40 12 32 12 22 C24 22 32 28 32 40Z"/><path stroke="#F4A7BF" d="M32 32 C32 18 40 10 52 8 C52 22 46 32 32 32Z"/></svg><h3>Grow at your pace.</h3><p>Learn the basics first, then start small. Investing involves risk.</p></article></div></div>
+  <div class="cards"><div class="reveal" style="--d:0.0s"><article class="card green" tabindex="0"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><path d="M18 8 H46 V56 L39 51 L32 56 L25 51 L18 56 Z"/><path d="M26 22 H38"/><path stroke="#FFF8F0" d="M26 34 H38"/></svg><h3>Know where it goes.</h3><p>Spending sorted into plain categories, with no judgement attached.</p></article></div><div class="reveal" style="--d:0.15s"><article class="card blush" tabindex="0"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><circle cx="30" cy="34" r="22"/><circle cx="30" cy="34" r="9"/><path stroke="#FFF8F0" d="M38 26 L52 10"/></svg><h3>Give it a goal.</h3><p>Name what you are saving for, set an amount and watch it fill up.</p></article></div><div class="reveal" style="--d:0.3s"><article class="card dark" tabindex="0"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><path d="M32 56 V32"/><path d="M32 40 C18 40 12 32 12 22 C24 22 32 28 32 40Z"/><path stroke="#F4A7BF" d="M32 32 C32 18 40 10 52 8 C52 22 46 32 32 32Z"/></svg><h3>Grow at your pace.</h3><p>Learn the basics first, then start small. Investing involves risk.</p></article></div></div>
 </section>
-<section class="how" id="how">
+<section class="how" id="how" tabindex="-1">
   <div class="two">
     <div><div class="reveal"><p class="eye">How it works</p><h2>Three taps to a goal.</h2></div><div class="step reveal" style="--d:0.0s"><div class="num">1</div><div><h3>Name it</h3><p>Make it something you actually want: a trip, a safety net, a first home.</p></div></div><div class="step reveal" style="--d:0.18s"><div class="num">2</div><div><h3>Set the amount</h3><p>Choose a monthly figure that feels doable. Change it whenever life does.</p></div></div><div class="step reveal" style="--d:0.36s"><div class="num">3</div><div><h3>Let it move</h3><p>Add to it every month and see each small step count.</p></div></div></div>
     <div class="reveal"><div class="goal"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#17402F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><circle cx="30" cy="34" r="22"/><circle cx="30" cy="34" r="9"/><path stroke="#F4A7BF" d="M38 26 L52 10"/></svg><h3>Trip to Japan</h3><p>€840 of €1,200</p><div class="bar" role="img" aria-label="70% saved"><div></div></div><p>€60 a month and you’re there in 6 months.</p><p class="small">Illustrative example</p></div></div>
@@ -158,7 +171,7 @@ footer{background:var(--co);color:var(--oat);padding:80px var(--pad) 40px;font-s
     <div><div class="reveal"><p class="eye">Learn</p><h2>Money talk, without the jargon.</h2></div><div class="reveal" style="--d:0.0s"><div class="term"><h3>ETF</h3><p>A basket of many investments that you can buy in one go.</p></div></div><div class="reveal" style="--d:0.15s"><div class="term"><h3>Emergency fund</h3><p>Money set aside for surprise costs.</p></div></div><div class="reveal" style="--d:0.3s"><div class="term"><h3>The 24-hour rule</h3><p>Before an unplanned buy, give it a day.</p></div></div></div>
   </div>
 </section>
-<section class="join" id="join"><div class="reveal">
+<section class="join" id="join" tabindex="-1"><div class="reveal">
   <h2>Small steps.<br>Big possibilities.</h2>
   <p>Be among the first to try véria.</p>
   <form><input type="email" required placeholder="Your email address" aria-label="Your email address"><button class="btn" type="submit">Join the waitlist</button></form>
